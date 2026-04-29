@@ -1,0 +1,161 @@
+.product-detail-section {
+    padding: 75px 0;
+}
+
+.detail-row {
+    min-height: 650px;
+}
+
+.detail-image-area {
+    height: 520px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detail-image-area img {
+    width: 95%;
+    height: 760px;
+    object-fit: contain;
+}
+
+.detail-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #d6b47d;
+    font-size: 34px;
+}
+
+.detail-arrow.left {
+    left: 0;
+}
+
+.detail-arrow.right {
+    right: 0;
+}
+
+.detail-breadcrumb {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.detail-breadcrumb a,
+.detail-breadcrumb span {
+    background: #f1f1f1;
+    color: #a7a7a7;
+    padding: 9px 13px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.detail-breadcrumb a:first-child {
+    color: #333;
+    font-size: 20px;
+}
+
+.detail-content h1 {
+    font-size: 64px;
+    line-height: 1.05;
+    font-weight: 800;
+    color: #070707;
+    margin-bottom: 28px;
+}
+
+.detail-content h2 {
+    color: #ff5b5f;
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.detail-desc {
+    max-width: 760px;
+    color: #17202a;
+    font-size: 22px;
+    line-height: 1.52;
+    margin-bottom: 42px;
+}
+
+.detail-actions {
+    display: flex;
+
+    gap: 28px;
+    margin-bottom: 40px;
+}
+
+.cart-area {
+    display: flex;
+    align-items: center;
+    background: #d9bd8f;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.quantity-box {
+    display: flex;
+    background: #fff;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.quantity-box button,
+.quantity-box span {
+    width: 43px;
+    height: 48px;
+    border: none;
+    background: #fff;
+    color: #285c6d;
+    font-size: 25px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.quantity-box span {
+    color: #000;
+}
+
+.detail-cart-btn {
+    border: none;
+    background: transparent;
+    color: #fff;
+    padding: 0 10px;
+    font-size: 24px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.detail-cart-btn svg {
+    font-size: 34px;
+}
+
+
+.add-wish {
+    margin-top: 30px;
+    .wishlist-btn {
+        border: none;
+        background: transparent;
+        color: #2f6d7c;
+        font-size: 18px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .wishlist-btn svg {
+        font-size: 26px;
+    }
+
+}

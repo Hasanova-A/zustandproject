@@ -1,0 +1,118 @@
+import { Product } from "@/types/productType";
+import { NextResponse } from "next/server";
+
+export const products: Product[]  = [
+  {
+    id: 1,
+    title: "Aarhus 3 seater sofa",
+    price: 5389.0,
+    image: "/images/sofa.webp",
+    category: "SOFAS & ARMCHAIRS",
+  },
+  {
+    id: 2,
+    title: "Bang Olufsen Beoplay",
+    price: 4550.0,
+    image: "/images/bang.webp",
+    category: "ACCESSORIES",
+  },
+  {
+    id: 3,
+    title: "Bat Lounge Low Back",
+    price: 450.0,
+    image: "/images/Bat.webp",
+    category: "CHAIRS",
+  },
+  {
+    id: 4,
+    title: "Bottle Grinder Set",
+    price: 42.0,
+    image: "/images/Bottle.webp",
+    category: "KITCHEN",
+  },
+  {
+    id: 5,
+    title: "Erik Buch Bar Stool",
+    price: 167.6,
+    image: "/images/Erik.webp",
+    category: "CHAIRS",
+  },
+  {
+    id: 6,
+    title: "Folded Vase Carbon",
+    price: 75.0,
+    image: "/images/Folded.webp",
+    category: "HOME DECOR",
+  },
+  {
+    id: 7,
+    title: "Fusuma Coffee Table",
+    price: 749.0,
+    image: "/images/fusuma.webp",
+    category: "TABLES",
+  },
+  {
+    id: 8,
+    title: "Lean Floor Light",
+    price: 198.0,
+    image: "/images/Lean.webp",
+    category: "LIGHTNING",
+  },
+  {
+    id: 9,
+    title: "Mid Century Sofa",
+    price: 1849.0,
+    image: "/images/Mid.webp",
+    category: "SOFAS & ARMCHAIRS",
+  },
+  {
+    id: 10,
+    title: "Modern Black Office Desk",
+    price: 300.0,
+    image: "/images/Modrest.webp",
+    category: "TABLES & CHAIRS",
+  },
+  {
+    id: 11,
+    title: "Nathan Lounge Chair",
+    price: 199.99,
+    image: "/images/Bat.webp",
+    category: "LIVING ROOM",
+  },
+  {
+    id: 12,
+    title: "Raffia Bar Stool",
+    price: 88.5,
+    image: "/images/Bat.webp",
+    category: "CHAIRS",
+  },
+  {
+    id: 13,
+    title: "Retreat Cotton Bath Mat",
+    price: 6.9,
+    image: "/images/Bat.webp",
+    category: "BATH ROOM",
+  },
+  {
+    id: 14,
+    title: "Richmond Wardrobes",
+    price: 749.0,
+    image: "/images/Bat.webp",
+    category: "BEDROOM",
+  },
+  {
+    id: 15,
+    title: "Santiago Dining Table",
+    price: 123.0,
+    image: "/images/Bat.webp",
+    category: "DINNING ROOM",
+  },
+  {
+    id: 16,
+    title: "Sideboard With Bar",
+    price: 234.0,
+    image: "/images/Bat.webp",
+    category: "LAUNDRY ROOM",
+  },
+];
+

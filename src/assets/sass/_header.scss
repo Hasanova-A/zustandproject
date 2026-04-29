@@ -1,0 +1,68 @@
+.head-nav {
+    ul {
+        gap: 20px;
+
+        li {
+            gap: 20px;
+            font-size: 20px;
+        }
+    }
+
+    .purchase-btn {
+        background-color: #d4bb91;
+        color: white;
+        border: none;
+        border-radius: 12px;
+        padding: 10px 10px;
+        font-size: 17px;
+        font-weight: 500;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: 0.3s ease;
+    }
+
+    .purchase-btn:hover {
+        opacity: 0.9;
+    }
+
+    .purchase-btn:active {
+        transform: scale(0.98);
+    }
+
+    .header-actions {
+        display: flex;
+        gap: 12px;
+    }
+
+    .action-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 12px;
+        border: none;
+        background-color: #d8bd92;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        position: relative;
+        transition: 0.2s ease;
+    }
+
+    .action-btn:hover {
+        background-color: #c9aa78;
+        transform: translateY(-2px);
+    }
+
+    .icon {
+        font-size: 20px;
+        color: #fff;
+    }
+
+    .cart-count {
+        position: absolute;
+        top: 7px;
+        right: 8px;
+        font-size: 11px;
+        color: #fff;
+    }
+}

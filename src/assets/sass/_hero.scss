@@ -1,0 +1,30 @@
+.hero-sec {
+    width: 100%;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+
+    .hero-text {
+        position: absolute;
+        margin-top: 70px;
+        margin-left: 50px;
+        width: 45%;
+        color: white;
+        h1{
+            font-size: 65px;
+        }
+        p{
+            font-size: 18px;
+        }
+    }
+
+    .hero-img {
+        width: 100%;
+        border-radius: 10px;
+
+        img {
+            border-radius: 50px;
+            width: 100%;
+        }
+    }
+}

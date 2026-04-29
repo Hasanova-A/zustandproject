@@ -1,0 +1,23 @@
+.about-sec{
+    display: flex;
+    align-items: center;
+    
+    .about-text{
+        margin-left: 30px;
+        h1{
+            font-size: 50px;
+        }
+        p{
+            font-size: 18px;
+            margin-top: 20px;
+        }
+    }
+    .about-img{
+        width: 100%;
+        display: flex;
+        justify-content: end;
+        img{
+            width: 100%;
+        }
+    }
+}
